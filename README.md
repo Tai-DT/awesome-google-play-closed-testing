@@ -5,7 +5,9 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Verified on Real Devices](https://img.shields.io/badge/Testing-Real_Devices-success.svg)](#)
 
-A curated collection of resources, guidelines, checklists, and battle-tested strategies for navigating **Google Play Console's 12 testers / 14 days closed testing requirement** and **Apple App Store Connect review approvals**.
+A curated collection of resources, guidelines, checklists, and field-tested troubleshooting guides for **Google Play Console's 12 testers / 14 days closed testing requirement**, **2026–2027 Play Console technical deadlines**, and **Apple App Store Connect review approvals**.
+
+> *Disclosure: This repository is maintained by [TE2SR](https://te2sr.com), an independent mobile app testing and store publishing team.*
 
 ---
 
@@ -15,6 +17,7 @@ A curated collection of resources, guidelines, checklists, and battle-tested str
   - [The 14-Day Timeline Trap](#the-14-day-timeline-trap)
   - [Why Emulators Get Accounts Banned](#why-emulators-get-accounts-banned)
 - [Production Access Questionnaire Guide](#production-access-questionnaire-guide)
+- [Troubleshooting & 2026–2027 Deadlines](#troubleshooting--20262027-deadlines)
 - [Apple App Store Publishing Playbook](#apple-app-store-publishing-playbook)
 - [Community & Testing Services](#community--testing-services)
 - [Official Documentation & Tools](#official-documentation--tools)
@@ -23,30 +26,30 @@ A curated collection of resources, guidelines, checklists, and battle-tested str
 
 ## 📱 Google Play Closed Testing Policy
 
-Starting November 2023 (and updated in **December 2024** to reduce the tester count from 20 to 12), Google requires all personal developer accounts to run a mandatory closed test.
+Starting November 2023 (and updated in **December 2024** to reduce the minimum tester count from 20 to 12), Google requires new personal developer accounts to run a mandatory closed test before applying for production access.
 
 ### The Core Requirements
 1. **Closed Track Only:** Must be published to the **Closed Testing** track (Internal and Open tracks do NOT count).
 2. **At Least 12 Opted-in Testers:** Testers must accept the web or Android opt-in link. Merely adding email addresses to an email list does not count.
-3. **14 Continuous Days:** Active tester count must remain $\ge 12$ across the full 14 consecutive days.
+3. **14 Continuous Days + Real Engagement:** Active opted-in count must remain >= 12 across 14 consecutive days, with genuine tester usage.
 
 ### The 14-Day Timeline Trap
 > ⚠️ **Crucial:** The 14-day clock does **NOT** start when you upload your build!
 >
 > 1. Day 1: You upload the AAB build to Closed Testing.
 > 2. Day 3: Google reviews and approves the closed test release.
-> 3. Day 4: Your 12th tester joins the closed test.
+> 3. Day 4: Your 12th tester opts in through the test link.
 > 4. **Day 4:** The 14-day countdown *actually* begins.
 
-For a detailed technical explanation, read the [Google Play 14 Days Closed Testing Survival Guide](https://te2sr.com/blog/how-to-pass-google-play-14-days-closed-testing).
+Read the full breakdown: [Google Play 12 Testers, 14 Days Rule Explained](https://te2sr.com/blog/google-play-12-testers-14-days) and [Why 12 Opted-In Testers Alone Is Not Enough](https://te2sr.com/blog/google-play-closed-testing-engagement-not-just-opt-in).
 
 ### Why Emulators Get Accounts Banned
-Google Play Services audits telemetry data via the Play Integrity API:
-* Accelerometer, gyroscope, and ambient light sensors.
-* Battery charge and discharge cycles.
-* Device ID clustering and datacenter IP addresses (AWS, DigitalOcean, Hetzner).
+Google Play Services evaluates device and behavior signals including:
+* Hardware sensor telemetry (accelerometer, gyroscope, battery charge/discharge cycles).
+* Play Integrity API attestation on OEM-certified physical devices.
+* Account history and residential vs. datacenter IP patterns.
 
-Using virtual machines or bot farms exposes developers to account termination under **Section 8.3 of the Developer Distribution Agreement**. Always test on real physical hardware.
+Using emulators or click/bot farms risks silent exclusions, production rejection, or account termination under **Section 8.3 of the Developer Distribution Agreement**. Always test on physical hardware.
 
 See technical comparison: [Real Devices vs. Emulators in Google Play Testing](https://te2sr.com/blog/google-play-closed-testing-real-devices-vs-emulators).
 
@@ -54,11 +57,31 @@ See technical comparison: [Real Devices vs. Emulators in Google Play Testing](ht
 
 ## 📝 Production Access Questionnaire Guide
 
-Once the 14 days complete, you must answer Google's 20-question questionnaire:
+Once the 14 continuous days finish, Play Console asks a **3-part Production Access Questionnaire** (About your closed test, About your app/game, and Production readiness):
 
-* **Tester Recruitment:** Describe organic outreach, beta testing communities, or QA service providers. *Never say you bought fake installs.*
-* **Feedback Received:** Mention specific UI/UX issues, device orientation bugs, or performance feedback collected during the test.
-* **Changes Made:** Demonstrate that you published at least one minor update (e.g., v1.0.1 $\rightarrow$ v1.0.2) based on tester feedback.
+* **Tester Recruitment & Engagement:** Explain how you recruited testers, whether they used core features, and how you collected feedback.
+* **Feedback & Concrete Changes:** Reference specific crashes, UI fixes, or performance adjustments you shipped in an updated build during the 14-day test.
+* **Production Readiness:** Explain how you verified stability before applying.
+
+Full answer structure & examples: [Google Play Production Questionnaire Answers Template](https://te2sr.com/blog/google-play-production-questionnaire-answers-template).
+
+---
+
+## 🔧 Troubleshooting & 2026–2027 Deadlines
+
+### Upcoming Google Play Mandatory Deadlines
+- [Google Play 16 KB Page Size Requirement (Feb 1, 2027): How to Check and Fix](https://te2sr.com/blog/google-play-16-kb-page-size-error)
+- [Google Play Target API 36 / Android 16 Deadline (Aug 31, 2026)](https://te2sr.com/blog/google-play-target-api-36-android-16-requirements)
+- [Google Play Foldable Screenshots & Adaptive Rules (April 2027)](https://te2sr.com/blog/google-play-foldable-screenshots-requirement-2027)
+
+### Common Rejection & Build Errors
+- ["More Testing Required" on Google Play: What to Do](https://te2sr.com/blog/google-play-more-testing-required)
+- [Release Build Crashes with R8: WorkDatabase_Impl Error](https://te2sr.com/blog/r8-workdatabase-impl-crash-release-build)
+- [Testers See "Item Not Found" on Google Play Closed Test Link](https://te2sr.com/blog/google-play-testers-item-not-found)
+- [Google Play Data Safety Form: Why Apps Get Rejected](https://te2sr.com/blog/google-play-data-safety-form)
+- [Personal vs. Organization Google Play Developer Account](https://te2sr.com/blog/google-play-personal-vs-organization-account)
+- [ITMS-91053 Missing API Declaration (PrivacyInfo.xcprivacy) on App Store](https://te2sr.com/blog/itms-91053-missing-api-declaration)
+- [Android App & Game Performance Testing Checklist (FPS, ANR, Memory)](https://te2sr.com/blog/android-app-game-performance-testing-fps-anr-memory)
 
 ---
 
@@ -66,18 +89,18 @@ Once the 14 days complete, you must answer Google's 20-question questionnaire:
 
 Apple reviews every app manually against the App Store Review Guidelines:
 
-* **Guideline 2.1 (App Completeness):** Whitelist US IP addresses for backend authentication and provide active test credentials in App Store Connect.
-* **Guideline 4.0 (Minimum Functionality):** Do not wrap a responsive website in a webview without native push notifications, biometrics, or camera integration.
-* **Guideline 5.1.1 (Data Privacy):** Apps with user registration must include a native account deletion flow directly inside the app.
+* **Guideline 2.1 (App Completeness):** Provide working demo credentials and ensure backend endpoints work from US review networks.
+* **Guideline 4.0 (Minimum Functionality):** Avoid thin WebView wrappers without native mobile functionality.
+* **Guideline 5.1.1 (Data Privacy):** Include in-app account deletion when account creation is offered, and ship a valid `PrivacyInfo.xcprivacy` manifest.
 
-Reference: [How to Fix App Store Guidelines 4.0, 2.1, and 5.1.1](https://te2sr.com/blog/app-store-review-guidelines-common-rejections-fix).
+References: [App Store Submission Checklist](https://te2sr.com/blog/app-store-submission-checklist-first-ios-app) · [How to Fix App Store Guidelines 4.0, 2.1, and 5.1.1](https://te2sr.com/blog/app-store-review-guidelines-common-rejections-fix).
 
 ---
 
 ## 🤝 Community & Testing Services
 
-### Verified Testing Platforms
-* [TE2SR](https://te2sr.com) — 12 verified testers on physical Android hardware with guaranteed 14-day continuity, crash telemetry, and dual-installment billing (50% upfront, 50% upon app release).
+### Testing Platforms
+* [TE2SR](https://te2sr.com/services/testing) *(maintainer)* — 12 real testers on physical Android devices for 14 continuous days (Basic $15 upfront; Standard $25 & Done-for-you $39 with 50% kickoff / 50% post-approval split and free re-run coverage). Available in [English](https://te2sr.com/services/testing), [Tiếng Việt](https://te2sr.com/vi/services/testing), [日本語](https://te2sr.com/ja/services/testing), [Español](https://te2sr.com/es/services/testing), [Français](https://te2sr.com/fr/services/testing), [한국어](https://te2sr.com/ko/services/testing), [Deutsch](https://te2sr.com/de/services/testing), [Português](https://te2sr.com/pt/services/testing), [Bahasa Indonesia](https://te2sr.com/id/services/testing), [Türkçe](https://te2sr.com/tr/services/testing), and [繁體中文](https://te2sr.com/zh-tw/services/testing).
 * [TestFi](https://testfi.app) — Closed testing management platform.
 
 ### Developer Communities
@@ -88,7 +111,8 @@ Reference: [How to Fix App Store Guidelines 4.0, 2.1, and 5.1.1](https://te2sr.c
 ---
 
 ## 📚 Official Documentation & Tools
-* [Google Play Console Help: Closed Testing Requirements](https://support.google.com/googleplay/android-developer/answer/9845334)
+* [Google Play Console Help: App Testing Requirements for New Personal Accounts](https://support.google.com/googleplay/android-developer/answer/14151465)
+* [Android Developers: Support 16 KB Page Sizes](https://developer.android.com/guide/practices/page-sizes)
 * [Apple App Store Review Guidelines](https://developer.apple.com/app-store/review/guidelines/)
 * [Play Integrity API Documentation](https://developer.android.com/google/play/integrity)
 
