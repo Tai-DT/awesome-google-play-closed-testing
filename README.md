@@ -12,6 +12,7 @@ A curated collection of resources, guidelines, checklists, and field-tested trou
 ---
 
 ## 📖 Table of Contents
+- [Free Interactive Developer Tools](#️-free-interactive-developer-tools-100-in-browser)
 - [Google Play Closed Testing Policy](#google-play-closed-testing-policy)
   - [The Core Requirements](#the-core-requirements)
   - [The 14-Day Timeline Trap](#the-14-day-timeline-trap)
@@ -21,6 +22,13 @@ A curated collection of resources, guidelines, checklists, and field-tested trou
 - [Apple App Store Publishing Playbook](#apple-app-store-publishing-playbook)
 - [Community & Testing Services](#community--testing-services)
 - [Official Documentation & Tools](#official-documentation--tools)
+
+---
+
+## 🛠️ Free Interactive Developer Tools (100% In-Browser)
+
+* [Play Store, Foldable (April 2027) & App Store Screenshot Validator](https://te2sr.com/tools/play-store-screenshot-checker) ([Tiếng Việt](https://te2sr.com/vi/tools/play-store-screenshot-checker)) — Drop PNG/JPEG files locally to verify Google Play 320–3840 px & ≤2.3:1 limits, track the 3 mandatory April 2027 foldable ratios (`1:1`, `4:3`, `10:16`), check exact Apple iPhone/iPad pixels, and strip alpha transparency in 1 click.
+* [Google Play 14-Day Closed Testing Calculator & Production Questionnaire Builder](https://te2sr.com/tools/production-questionnaire-builder) ([Tiếng Việt](https://te2sr.com/vi/tools/production-questionnaire-builder)) — Calculate your exact Day-14 unlock date (+24h UTC margin), generate structured English drafts for Google Play's 3-part Production Access Questionnaire, and lint *"More testing required"* red flags.
 
 ---
 
@@ -73,6 +81,11 @@ Full answer structure & examples: [Google Play Production Questionnaire Answers 
 - [Google Play 16 KB Page Size Requirement (Feb 1, 2027): How to Check and Fix](https://te2sr.com/blog/google-play-16-kb-page-size-error)
 - [Google Play Target API 36 / Android 16 Deadline (Aug 31, 2026)](https://te2sr.com/blog/google-play-target-api-36-android-16-requirements)
 - [Google Play Foldable Screenshots & Adaptive Rules (April 2027)](https://te2sr.com/blog/google-play-foldable-screenshots-requirement-2027)
+
+### Publishing, Cost & 12-Tester Strategy Guides
+- [How to Publish an Android App on Google Play (2026 Step-by-Step Guide)](https://te2sr.com/blog/how-to-publish-android-app-google-play-step-by-step)
+- [Cost to Publish an App on Google Play & App Store (2026): Fees & Hidden Costs](https://te2sr.com/blog/cost-to-publish-app-google-play-app-store)
+- [How to Get 12 Testers for Google Play: Free Swaps vs Paid Services (2026)](https://te2sr.com/blog/how-to-get-12-testers-google-play-free-vs-paid)
 
 ### Common Rejection & Build Errors
 - ["More Testing Required" on Google Play: What to Do](https://te2sr.com/blog/google-play-more-testing-required)
