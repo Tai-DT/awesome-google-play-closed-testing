@@ -27,8 +27,9 @@ A curated collection of resources, guidelines, checklists, and field-tested trou
 
 ## 🛠️ Free Interactive Developer Tools (100% In-Browser)
 
-* [Play Store, Foldable (April 2027) & App Store Screenshot Validator](https://te2sr.com/tools/play-store-screenshot-checker) ([Tiếng Việt](https://te2sr.com/vi/tools/play-store-screenshot-checker)) — Drop PNG/JPEG files locally to verify Google Play 320–3840 px & ≤2.3:1 limits, track the 3 mandatory April 2027 foldable ratios (`1:1`, `4:3`, `10:16`), check exact Apple iPhone/iPad pixels, and strip alpha transparency in 1 click.
+* [Play Store, Foldable (April 2027) & App Store Screenshot Validator](https://te2sr.com/tools/play-store-screenshot-checker) ([Tiếng Việt](https://te2sr.com/vi/tools/play-store-screenshot-checker) · [日本語](https://te2sr.com/ja/tools/play-store-screenshot-checker) · [한국어](https://te2sr.com/ko/tools/play-store-screenshot-checker) · [Deutsch](https://te2sr.com/de/tools/play-store-screenshot-checker) · [Français](https://te2sr.com/fr/tools/play-store-screenshot-checker) · [Español](https://te2sr.com/es/tools/play-store-screenshot-checker) · [Português](https://te2sr.com/pt/tools/play-store-screenshot-checker) · [Türkçe](https://te2sr.com/tr/tools/play-store-screenshot-checker) · [Bahasa Indonesia](https://te2sr.com/id/tools/play-store-screenshot-checker) · [繁體中文](https://te2sr.com/zh-tw/tools/play-store-screenshot-checker)) — Drop PNG/JPEG files locally to verify Google Play 320–3840 px & ≤2.3:1 limits, track the 3 mandatory April 2027 foldable ratios (`1:1`, `4:3`, `10:16`), check exact Apple iPhone/iPad pixels, and strip alpha transparency in 1 click.
 * [Google Play 14-Day Closed Testing Calculator & Production Questionnaire Builder](https://te2sr.com/tools/production-questionnaire-builder) ([Tiếng Việt](https://te2sr.com/vi/tools/production-questionnaire-builder)) — Calculate your exact Day-14 unlock date (+24h UTC margin), generate structured English drafts for Google Play's 3-part Production Access Questionnaire, and lint *"More testing required"* red flags.
+* [TE2SR Public Read-Only MCP Server](https://te2sr.com/.well-known/mcp/server-card.json) (`https://te2sr.com/mcp`) — Streamable HTTP Model Context Protocol server exposing 14-day closed testing timeline math, April 2027 foldable screenshot validation, Production Questionnaire linting, and store release guide search directly to AI coding agents.
 
 ---
 
@@ -94,6 +95,9 @@ Full answer structure & examples: [Google Play Production Questionnaire Answers 
 - [Google Play Data Safety Form: Why Apps Get Rejected](https://te2sr.com/blog/google-play-data-safety-form)
 - [Personal vs. Organization Google Play Developer Account](https://te2sr.com/blog/google-play-personal-vs-organization-account)
 - [ITMS-91053 Missing API Declaration (PrivacyInfo.xcprivacy) on App Store](https://te2sr.com/blog/itms-91053-missing-api-declaration)
+- [Flutter & React Native on Google Play Closed Testing: Build & Release Checklist](https://te2sr.com/blog/flutter-react-native-google-play-closed-testing)
+- [Google Play Account Deletion Policy: In-App & Web URL Checklist](https://te2sr.com/blog/google-play-account-deletion-policy-checklist)
+- [How to Get 5-Star App Reviews Safely (In-App Review API & Policy Rules)](https://te2sr.com/blog/how-to-get-5-star-app-reviews-safely)
 - [Android App & Game Performance Testing Checklist (FPS, ANR, Memory)](https://te2sr.com/blog/android-app-game-performance-testing-fps-anr-memory)
 
 ---
@@ -106,7 +110,7 @@ Apple reviews every app manually against the App Store Review Guidelines:
 * **Guideline 4.0 (Minimum Functionality):** Avoid thin WebView wrappers without native mobile functionality.
 * **Guideline 5.1.1 (Data Privacy):** Include in-app account deletion when account creation is offered, and ship a valid `PrivacyInfo.xcprivacy` manifest.
 
-References: [App Store Submission Checklist](https://te2sr.com/blog/app-store-submission-checklist-first-ios-app) · [How to Fix App Store Guidelines 4.0, 2.1, and 5.1.1](https://te2sr.com/blog/app-store-review-guidelines-common-rejections-fix).
+References: [App Store Submission Checklist](https://te2sr.com/blog/app-store-submission-checklist-first-ios-app) · [TestFlight iOS Beta Testing Guide](https://te2sr.com/blog/testflight-ios-beta-testing-guide) · [How to Fix App Store Guidelines 4.0, 2.1, and 5.1.1](https://te2sr.com/blog/app-store-review-guidelines-common-rejections-fix).
 
 ---
 
