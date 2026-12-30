@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Awesome Google Play Closed Testing &amp; App Store Publishing Handbook (2026–2027)</title>
+  <meta name="description" content="Open-source handbook for Google Play 12 testers / 14 days closed testing, April 2027 foldable screenshots, Feb 2027 16 KB page size, Production Questionnaire templates, and Apple App Store publishing." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://tai-dt.github.io/awesome-google-play-closed-testing/" />
+  <style>
+    :root { --bg: #0f172a; --card: #ffffff; --ink: #0f172a; --muted: #475569; --accent: #2563eb; --border: #e2e8f0; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: #f8fafc; line-height: 1.65; }
+    header { background: var(--bg); color: #fff; padding: 3rem 1.25rem; border-bottom: 1px solid #1e293b; }
+    .wrap { max-width: 900px; margin: 0 auto; }
+    header h1 { margin: 0 0 0.75rem; font-size: clamp(1.75rem, 3.5vw, 2.5rem); line-height: 1.2; }
+    header p { margin: 0; color: #cbd5e1; max-width: 720px; }
+    .badges { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.25rem; }
+    .badges a { display: inline-block; padding: 0.45rem 0.9rem; border-radius: 8px; font-size: 0.875rem; font-weight: 600; text-decoration: none; }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-ghost { background: rgba(255,255,255,0.1); color: #fff; border: 1px solid rgba(255,255,255,0.2); }
+    main { padding: 2rem 1.25rem 4rem; }
+    section { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 1.5rem 1.75rem; margin-bottom: 1.5rem; }
+    h2 { margin-top: 0; font-size: 1.35rem; color: var(--ink); border-bottom: 1px solid var(--border); padding-bottom: 0.5rem; }
+    a { color: var(--accent); }
+    ul { padding-left: 1.25rem; }
+    li { margin-bottom: 0.45rem; }
+    .disclosure { background: #eff6ff; border-left: 4px solid var(--accent); padding: 0.85rem 1rem; border-radius: 6px; font-size: 0.92rem; color: #1e3a8a; margin-bottom: 1.5rem; }
+    footer { text-align: center; padding: 2rem 1rem; font-size: 0.85rem; color: var(--muted); border-top: 1px solid var(--border); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>Awesome Google Play Closed Testing &amp; App Store Publishing</h1>
+      <p>Curated open-source handbook, free browser validators, 2026–2027 Play Console deadline checklists, and public MCP tools for Android &amp; iOS developers.</p>
+      <div class="badges">
+        <a class="btn-primary" href="https://te2sr.com/tools/play-store-screenshot-checker">Play Store &amp; 2027 Foldable Screenshot Validator</a>
+        <a class="btn-ghost" href="https://te2sr.com/tools/production-questionnaire-builder">14-Day Calculator &amp; Questionnaire Builder</a>
+        <a class="btn-ghost" href="https://te2sr.com/tools/mcp-server">Public Read-Only MCP Server</a>
+        <a class="btn-ghost" href="https://github.com/Tai-DT/awesome-google-play-closed-testing">GitHub Repository</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="disclosure">
+      <strong>Disclosure:</strong> This open-source handbook (MIT license) is maintained by <a href="https://te2sr.com/">TE2SR</a>, an independent mobile app testing and store publishing team. Every free tool listed below runs locally or read-only with no sign-up required.
+    </div>
+
+    <section>
+      <h2>Free Interactive Developer Utilities (No Sign-Up)</h2>
+      <ul>
+        <li><a href="https://te2sr.com/tools/play-store-screenshot-checker">Play Store, Foldable (April 2027) &amp; App Store Screenshot Validator</a> — Verify Google Play 320–3840 px &amp; &le;2.3:1 aspect ratio limits, track the 3 mandatory April 2027 foldable ratios (<code>1:1</code>, <code>4:3</code>, <code>10:16</code>), check exact Apple iPhone/iPad pixels, and strip PNG alpha channels locally in 1 click. Available in 11 languages including <a href="https://te2sr.com/vi/tools/play-store-screenshot-checker">Tiếng Việt</a>, <a href="https://te2sr.com/ja/tools/play-store-screenshot-checker">日本語</a>, <a href="https://te2sr.com/ko/tools/play-store-screenshot-checker">한국어</a>, <a href="https://te2sr.com/de/tools/play-store-screenshot-checker">Deutsch</a>, <a href="https://te2sr.com/fr/tools/play-store-screenshot-checker">Français</a>, <a href="https://te2sr.com/es/tools/play-store-screenshot-checker">Español</a>, <a href="https://te2sr.com/pt/tools/play-store-screenshot-checker">Português</a>, <a href="https://te2sr.com/tr/tools/play-store-screenshot-checker">Türkçe</a>, <a href="https://te2sr.com/id/tools/play-store-screenshot-checker">Bahasa Indonesia</a>, and <a href="https://te2sr.com/zh-tw/tools/play-store-screenshot-checker">繁體中文</a>.</li>
+        <li><a href="https://te2sr.com/tools/production-questionnaire-builder">Google Play 14-Day Closed Testing Calculator &amp; Production Questionnaire Builder</a> — Calculate your Day-14 end date + Day-15 UTC safety buffer, generate tailored English answers for all 3 parts of the Production Access Questionnaire, and lint common <em>"More testing required"</em> red flags.</li>
+        <li><a href="https://te2sr.com/tools/mcp-server">TE2SR Public Read-Only MCP Server &amp; Embeddable README Badges</a> — Connect Claude, Cursor, VS Code, or Windsurf to <code>https://te2sr.com/mcp</code> (Streamable HTTP, zero auth) for live screenshot validation, 14-day timeline math, and Production Questionnaire linting.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>2026–2027 Google Play Mandatory Technical Deadlines</h2>
+      <ul>
+        <li><a href="https://te2sr.com/blog/google-play-16-kb-page-size-error">Google Play 16 KB Page Size Requirement (February 1, 2027)</a> — How to inspect <code>.so</code> ELF alignment with <code>llvm-objdump</code> and update NDK / Flutter / React Native dependencies.</li>
+        <li><a href="https://te2sr.com/blog/google-play-target-api-36-android-16-requirements">Google Play Target API 36 / Android 16 Deadline (August 31, 2026)</a> — Migration checklist covering edge-to-edge UI and adaptive layouts.</li>
+        <li><a href="https://te2sr.com/blog/google-play-foldable-screenshots-requirement-2027">Google Play April 2027 Foldable Screenshots &amp; Tier 3 Adaptive Rules</a> — Exact <code>1:1</code>, <code>4:3</code>, and <code>10:16</code> specs and Android Emulator capture commands.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Google Play Closed Testing (12 Testers &times; 14 Days) &amp; Release Troubleshooting</h2>
+      <ul>
+        <li><a href="https://te2sr.com/blog/google-play-12-testers-14-days">Google Play 12 Testers / 14 Days Closed Testing Rule Explained</a></li>
+        <li><a href="https://te2sr.com/blog/google-play-closed-testing-engagement-not-just-opt-in">Why 12 Opted-In Testers Alone Is Not Enough (Real Engagement Rules)</a></li>
+        <li><a href="https://te2sr.com/blog/google-play-production-questionnaire-answers-template">Google Play Production Questionnaire Answers Template (Strong vs Weak Examples)</a></li>
+        <li><a href="https://te2sr.com/blog/google-play-more-testing-required">How to Fix "More Testing Required" on Google Play</a></li>
+        <li><a href="https://te2sr.com/blog/flutter-react-native-google-play-closed-testing">Flutter &amp; React Native on Google Play Closed Testing: SHA-1, R8 &amp; 16 KB Checklist</a></li>
+        <li><a href="https://te2sr.com/blog/r8-workdatabase-impl-crash-release-build">Fixing Release Build Crashes with R8 (<code>WorkDatabase_Impl</code> Error)</a></li>
+        <li><a href="https://te2sr.com/blog/google-play-account-deletion-policy-checklist">Google Play Account Deletion Policy: In-App &amp; Public Web URL Checklist</a></li>
+        <li><a href="https://te2sr.com/blog/google-play-data-safety-form">Google Play Data Safety Form Guide: Third-Party SDKs &amp; Manifest Cross-Checks</a></li>
+        <li><a href="https://te2sr.com/blog/google-play-closed-testing-real-devices-vs-emulators">Real Physical Android Devices vs Emulators in Closed Testing</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Apple App Store, TestFlight &amp; Policy-Safe Growth</h2>
+      <ul>
+        <li><a href="https://te2sr.com/blog/app-store-submission-checklist-first-ios-app">App Store Submission Checklist for First-Time iOS Releases</a></li>
+        <li><a href="https://te2sr.com/blog/testflight-ios-beta-testing-guide">TestFlight iOS Beta Testing Guide: Internal vs External Groups &amp; Beta App Review</a></li>
+        <li><a href="https://te2sr.com/blog/app-store-review-guidelines-common-rejections-fix">How to Fix App Store Rejections: Guidelines 2.1, 4.0 &amp; 5.1.1</a></li>
+        <li><a href="https://te2sr.com/blog/itms-91053-missing-api-declaration">Fixing ITMS-91053 Missing API Declaration (<code>PrivacyInfo.xcprivacy</code>)</a></li>
+        <li><a href="https://te2sr.com/blog/how-to-get-5-star-app-reviews-safely">How to Get 5-Star App Reviews Safely with In-App Review API &amp; SKStoreReviewController</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Real-Device QA &amp; Official Resources</h2>
+      <ul>
+        <li><a href="https://te2sr.com/google-play-release-audit">TE2SR 24-Hour Google Play Release Audit</a> — Manual P0/P1/P2 readiness check covering 12&times;14 eligibility, questionnaire, and Data safety.</li>
+        <li><a href="https://te2sr.com/services/testing">TE2SR Google Play 12&times;14 Closed Testing</a> — 12 real testers on physical Android devices for 14 continuous days (zero emulators).</li>
+        <li><a href="https://te2sr.com/services/publishing">TE2SR iOS App Store &amp; Dual-Store Publishing</a> — Guided or done-for-you App Store Connect setup and rejection handling.</li>
+        <li><a href="https://support.google.com/googleplay/android-developer/answer/14151465" rel="noopener">Google Play Console Help: App Testing Requirements</a></li>
+        <li><a href="https://developer.android.com/guide/practices/page-sizes" rel="noopener">Android Developers: Support 16 KB Page Sizes</a></li>
+        <li><a href="https://developer.apple.com/app-store/review/guidelines/" rel="noopener">Apple App Store Review Guidelines</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Open-source MIT documentation maintained by <a href="https://te2sr.com/">TE2SR</a> · <a href="https://github.com/Tai-DT/awesome-google-play-closed-testing">Contribute on GitHub</a> · <a href="https://tai-dt.github.io/te2sr-play-store-mcp/">TE2SR MCP Server Docs</a></p>
+  </footer>
+</body>
+</html>
